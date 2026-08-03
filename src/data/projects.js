@@ -1,0 +1,136 @@
+import { Gem, Sparkles, HeartPulse, ShieldAlert, UtensilsCrossed } from "lucide-react";
+import { CONTACT } from "./socials";
+
+// `image` + `device` pair drives the mockup: "laptop" renders the screenshot
+// inside a MacBook frame, "phone" renders it inside a phone frame. Projects
+// without a real screenshot fall back to the icon banner (no invented images).
+export const PROJECTS = [
+  {
+    title: "Tarshiram Diamonds",
+    category: "Luxury E-Commerce",
+    tagline: "Luxury diamond e-commerce website",
+    description:
+      "A premium e-commerce platform for a diamond retailer, designed to make high-value purchases feel as trustworthy and refined online as they would in a showroom, with a full shopping and checkout experience.",
+    role: "Full Stack Developer — designed and built the entire storefront solo.",
+    features: [
+      "Luxury-focused product pages with detailed specs",
+      "Shopping cart and secure checkout flow",
+      "Category and price-based filtering",
+      "Order confirmation and email notifications",
+      "Responsive, elegant UI tailored for a premium brand",
+    ],
+    tech: ["React", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
+    Icon: Sparkles,
+    image: "/projects/tarshiram.jpg",
+    device: "laptop",
+    demo: null,
+    code: CONTACT.github,
+  },
+  {
+    title: "MIH Gems",
+    category: "Business Website",
+    tagline: "Business website for a gemstone company",
+    description:
+      "A professional business website built for a gemstone trading company to showcase its catalog, build credibility with buyers, and generate direct inquiries — replacing informal, message-based sales with a proper digital storefront.",
+    role: "Full Stack Developer — designed and built the site solo.",
+    features: [
+      "Product catalog with categorized gemstone listings",
+      "High-resolution image galleries for each piece",
+      "Business inquiry and contact form",
+      "Fully responsive layout for mobile buyers",
+      "Fast page loads optimized for low-bandwidth users",
+    ],
+    tech: ["React", "Tailwind CSS", "Node.js", "MongoDB"],
+    Icon: Gem,
+    image: "/projects/mihgems.jpg",
+    device: "phone",
+    demo: null,
+    code: CONTACT.github,
+  },
+  {
+    title: "Red Chilli Restaurant",
+    category: "Restaurant Website",
+    tagline: "Modern grill-house website with online reservations",
+    description:
+      "A warm, editorial-style website for a modern Indian grill house — built to sell the atmosphere as much as the menu, with a reservation flow and a menu that's easy to browse on a phone at the table.",
+    role: "Full Stack Developer — designed and built the site solo.",
+    features: [
+      "Editorial hero with reservation and menu call-to-actions",
+      "Ratings, reviews, and dining-feature highlights up front",
+      "Table reservation flow",
+      "Menu browsing built for mobile-first ordering context",
+      "Fully responsive, restaurant-brand-appropriate visual design",
+    ],
+    tech: ["React", "Tailwind CSS", "Node.js"],
+    Icon: UtensilsCrossed,
+    image: "/projects/red-chilli.jpg",
+    device: "phone",
+    demo: "https://redchillirestaurant.netlify.app",
+    code: CONTACT.github,
+  },
+  {
+    title: "Rakshak AI",
+    category: "AI Safety Platform",
+    tagline: "AI-powered multilingual scam detection platform",
+    description:
+      "An AI-powered platform that protects users from UPI, SMS, WhatsApp, and phishing scams by analyzing incoming messages in real time and explaining exactly why a message is risky — in multiple Indian languages.",
+    features: [
+      "Detects fraudulent SMS and WhatsApp messages",
+      "AI-powered scam risk analysis with a probability score",
+      "Plain-language explanation of why a message is suspicious",
+      "Actionable safety recommendations for the user",
+      "Support for multiple Indian languages",
+      "Fast, real-time analysis via REST API",
+    ],
+    isTeamProject: true,
+    contributions: [
+      "Team Lead",
+      "Frontend Development",
+      "Project Ideation",
+      "Research",
+      "Presentation",
+      "Team Collaboration",
+    ],
+    tech: [
+      "React.js",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "Python (AI Service)",
+      "MongoDB",
+      "REST API",
+      "Vite",
+      "Render",
+    ],
+    Icon: ShieldAlert,
+    demo: null,
+    code: CONTACT.github,
+    codeLabel: "Team Repository",
+  },
+  {
+    title: "Maternal Healthcare Monitoring System",
+    category: "Healthcare System",
+    tagline: "Real-time monitoring system for maternal health",
+    description:
+      "A monitoring system that tracks maternal health indicators and surfaces risk signals to healthcare providers through a clear, real-time dashboard — built to support faster, more confident clinical decisions.",
+    features: [
+      "Real-time tracking of key maternal health vitals",
+      "Risk-level indicators and alerts for providers",
+      "Patient records dashboard for care teams",
+      "Historical data view for tracking trends over time",
+      "Secure, role-based access to patient information",
+    ],
+    isTeamProject: true,
+    contributions: [
+      "Ideation",
+      "Frontend Development",
+      "UI/UX",
+      "Team Collaboration",
+    ],
+    tech: ["React", "Python", "Flask", "MongoDB"],
+    Icon: HeartPulse,
+    demo: null,
+    code: CONTACT.github,
+    codeLabel: "Team Repository",
+  },
+];
